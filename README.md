@@ -49,3 +49,7 @@ WhatsApp `(+57) 301 512 39 91` · Instagram `@longevitymedicaldoctor` · `longev
 `lci-brand-system` (Longevity Clinical Institute) · `lai-brand-system` (Longevity Academic
 Institute) · `lri-brand-system` (Longevity Research Institute) · `tlj-brand-system` (The
 Longevity Journal).
+
+## Skill / plugin
+
+Este repositorio es también un marketplace de Claude: `plugins/carolina-rodriguez-md-brand/skills/carolina-rodriguez-md-design-system/SKILL.md`.

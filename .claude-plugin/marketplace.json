@@ -1,0 +1,15 @@
+{
+  "name": "carolina-rodriguez-md-brand-system",
+  "owner": { "name": "Dra. Carolina Rodríguez — Longevity Medicine" },
+  "metadata": {
+    "description": "Marketplace de la marca personal Carolina Rodríguez, MD. Este repositorio es la fuente única; Cowork, Claude Code y Claude Design se actualizan desde aquí.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "carolina-rodriguez-md-brand",
+      "source": "./plugins/carolina-rodriguez-md-brand",
+      "description": "Motor de marca personal de la Dra. Carolina Rodríguez, MD: wordmark y sello, paleta, tipografía (Mencken Std + Poppins) y reglas de pieza."
+    }
+  ]
+}
