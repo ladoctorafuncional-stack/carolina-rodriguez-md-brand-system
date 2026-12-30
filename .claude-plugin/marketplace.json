@@ -1,0 +1,15 @@
+{
+  "name": "carolina-rodriguez-md-brand-system",
+  "owner": { "name": "Dra. Carolina Rodríguez" },
+  "metadata": {
+    "description": "Marketplace de la marca personal de Carolina Rodríguez, MD. Este repositorio es la fuente única; Cowork, Claude Code y Claude Design se actualizan desde aquí.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cr-brand",
+      "source": "./plugins/cr-brand",
+      "description": "Motor de marca personal de la Dra. Carolina Rodríguez: logotipo (wordmark + sello), paleta y tipografía compartidas con LCI."
+    }
+  ]
+}
