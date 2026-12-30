@@ -1,3 +1,5 @@
+> **REGLA 29-dic-2026 (Dra.): las piezas YA NO llevan la cápsula/pill de contacto** (web + WhatsApp + usuario): ruido visual. Reemplaza lo que diga este manual sobre el «pill de contacto» como cierre obligado (feed, historias, portadas). Solo si ella la pide expresamente.
+
 # MANUAL DE MARCA — Carolina Rodríguez, MD
 
 Fuente única de verdad para diseñar cualquier pieza de la **marca personal** de la Dra. Carolina

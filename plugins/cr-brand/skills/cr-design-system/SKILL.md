@@ -28,6 +28,7 @@ para comunicación institucional de LCI o LAI — ahí el logo y el default son 
 
 Navy `#2A3649` (principal) · Light blue `#CAD3DD` · Azul medio `#5D768C` (acento/resaltado) ·
 Gold `#D2B58A` (apoyo puntual, nunca dominante) · Cream `#EDE5DA` · Paper `#FBF9F6`.
+**Regla de la Dra. para las piezas de su perfil: sin beige.** Usar blancos, azules de la paleta o el resaltado; cream/paper solo si ella lo pide.
 
 ## Tipografía
 
@@ -42,9 +43,12 @@ para la jerarquía exacta de pesos por rol.
   perfil, favicon.
 
 Color según fondo: oscuro → versión `_claro`. Claro → versión `_oscuro`. No se recolorea ni se
-recompone el lockup.
+recompone el lockup. Reserva mínima 2X (X = altura de una mayúscula del wordmark). En fotos va directo sobre zona limpia (sin caja ni halo), a 108 px de la esquina; nunca sobre cara, pelo, pantallas ni junto a la marca de otro.
 
-## Contacto
+## Sin cápsula de contacto (29-dic-2026)
+Las piezas **no llevan** la cápsula/pill de contacto (web + WhatsApp + usuario). Solo si la Dra. la pide expresamente.
+
+## Contacto (para firmas y documentos)
 
 WhatsApp `(+57) 301 512 39 91` · Instagram `@longevitymedicaldoctor` · `longevitymedicaldoctor.com.co`
 · correo `longevitymedicaldoctor@gmail.com`.
@@ -52,5 +56,8 @@ WhatsApp `(+57) 301 512 39 91` · Instagram `@longevitymedicaldoctor` · `longev
 ## Antes de entregar cualquier pieza
 
 1. Confirmar que el logo usado es wordmark o sello de `brand/logos/`, sin recomponer.
-2. Confirmar que el contacto que cierra la pieza es el personal (no el institucional de LCI).
+2. Confirmar que la pieza NO lleva cápsula de contacto (salvo petición expresa); si se muestra contacto, es el personal (no el institucional de LCI).
 3. Si la pieza es para una de las clínicas/academias, usar el skill de esa marca, no este.
+
+## Producir piezas gráficas
+Se usan el motor y las reglas de `lci-brand-system` (plugin `lci-piezas-graficas`: espaciado medido —23 px entre líneas del título, 42 px título→párrafo, 14 px entre líneas del párrafo—, auditor de pieza, foto a sangre con color real, texto ≥ 30 px, referencias ≥ 20 px, sin palabra sola en la última línea, `CORRECCIONES-28-DIC-2026.md`) con el logo y la paleta de esta marca. Fotos reales de ella: solo encuadre, luz y velo; no cambiar cara, cuerpo, pelo ni ropa; no voltear fotos con letras; no subir originales al repositorio (es público).
