@@ -22,7 +22,7 @@ repositorio la separa como fuente única.
 ## Paleta
 
 Navy `#2A3649` · Light blue `#CAD3DD` · Azul medio `#5D768C` · Gold `#D2B58A` · Cream `#EDE5DA` ·
-Paper `#FBF9F6`. Misma paleta de LCI — ver el manual para proporciones de uso.
+Paper `#FBF9F6`. Misma paleta de LCI, pero el beige no se usa como fondo en esta marca; ver el manual.
 
 ## Tipografía
 
@@ -30,8 +30,8 @@ Mencken Std (display, titulares, acentos itálicos) + Poppins (texto de sistema)
 
 ## Logo
 
-- **Wordmark** (`brand/logos/wordmark_*.png`) — «Carolina Rodríguez, MD · Longevity Medicine». Uso principal.
-- **Sello** (`brand/logos/sello_*.png`) — monograma circular «CR». Formatos pequeños, foto de perfil.
+- **Wordmark** (`brand/logos/wordmark_navy_PARA-FONDO-CLARO.png` y `wordmark_crema_PARA-FONDO-OSCURO.png`) — «Carolina Rodríguez, MD · Longevity Medicine». Uso principal.
+- **Sello** (`brand/logos/sello_navy_PARA-FONDO-CLARO.png` y `sello_crema_PARA-FONDO-OSCURO.png`) — monograma circular «CR». Formatos pequeños, foto de perfil.
 
 ## Contacto
 

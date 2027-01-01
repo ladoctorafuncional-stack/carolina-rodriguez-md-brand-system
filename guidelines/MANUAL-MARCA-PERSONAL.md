@@ -21,8 +21,9 @@ por ella.
 | Fondo | Paper | `#FBF9F6` |
 | Filete | Line | `#E3DACE` |
 
-Mismas proporciones de uso que LCI: navy como principal, azul medio para acentos/resaltados,
-beige/paper como fondos claros, gold como apoyo puntual (nunca dominante). Tokens en
+Navy como principal, azul medio para acentos y resaltados, azul claro y blanco como fondos claros,
+gold como apoyo puntual (nunca dominante). **El beige (cream, paper) no se usa como fondo en esta
+marca** (regla del 27-dic-2026); la tinta crema del logo sí es correcta. Tokens en
 `tokens/colors.css`.
 
 ---
@@ -48,11 +49,16 @@ Dos formas, un solo sistema (`brand/logos/`):
 
 | Forma | Archivos | Cuándo |
 |---|---|---|
-| **Wordmark** (principal) | `wordmark_claro.png` / `wordmark_oscuro.png` | «CAROLINA RODRÍGUEZ, MD · LONGEVITY MEDICINE». Úsalo siempre que haya espacio: cabeceras, portadas, firma de cierre. |
-| **Sello** (símbolo) | `sello_claro.png` / `sello_oscuro.png` | Monograma circular «CR · LONGEVITY MEDICINE». Para formatos pequeños: foto de perfil en redes, favicon, marca de agua, impresiones pequeñas. |
+| **Wordmark** (principal) | `wordmark_navy_PARA-FONDO-CLARO.png` / `wordmark_crema_PARA-FONDO-OSCURO.png` | «CAROLINA RODRÍGUEZ, MD · LONGEVITY MEDICINE». Úsalo siempre que haya espacio: cabeceras, portadas, firma de cierre. |
+| **Sello** (símbolo) | `sello_navy_PARA-FONDO-CLARO.png` / `sello_crema_PARA-FONDO-OSCURO.png` | Monograma circular «CR · LONGEVITY MEDICINE». Para formatos pequeños: foto de perfil en redes, favicon, marca de agua, impresiones pequeñas. |
 
-**Color según fondo:** fondo oscuro (navy) → versión `_claro` (crema/blanco). Fondo claro (beige/
-paper/blanco) → versión `_oscuro` (navy). No se recolorea fuera de estas dos tintas ni se
+**Color según fondo:** fondo oscuro → tinta crema (`_crema_PARA-FONDO-OSCURO`). Fondo claro → tinta
+navy (`_navy_PARA-FONDO-CLARO`). Ambas son PNG transparentes.
+
+**Archivos anteriores:** `_claro` es la tinta navy (para fondo claro) y `_oscuro` es la tinta crema
+sobre una placa navy opaca. Se conservan por compatibilidad; en piezas nuevas, usar los de la tabla.
+
+No se recolorea fuera de estas dos tintas ni se
 recompone el lockup.
 
 **Área de reserva:** igual criterio que LCI — X = altura de una mayúscula del wordmark; reserva
@@ -87,8 +93,8 @@ Sistema personal, distinto del institucional de LCI:
 - Web: `longevitymedicaldoctor.com.co`
 - Correo: `longevitymedicaldoctor@gmail.com`
 
-Pill de contacto = motivo de cierre obligado en piezas de redes (outline redondeado o relleno
-translúcido; WhatsApp + IG + web), igual criterio que LCI.
+Estos datos van en documentos, firmas y materiales impresos. **En publicaciones de redes no va la
+cápsula con web ni WhatsApp** (regla del 29-dic-2026): crea ruido visual.
 
 ---
 
@@ -96,9 +102,11 @@ translúcido; WhatsApp + IG + web), igual criterio que LCI.
 
 Mismo catálogo que LCI (es la misma mano de diseño, "estilo Paola"): barra de **resaltado**
 translúcida detrás de una palabra · **caja de borde fino** alrededor de la línea-acento ·
-**conector** con nodos para sub-listas · **viñetas ✦** doradas · **lista ✓** dorada con
+**conector** con nodos para sub-listas · **lista ✓** dorada con
 subrayado · **caja de borde dorado** para ofertas/CTA · **bloque de fecha** (oro tracked +
 reglas) · **panel de foto vertical** con marca de recorte "+".
+
+No se usan viñetas ✦ ni bolitas: el recurso gráfico es la línea con puntos de Paola.
 
 ---
 
